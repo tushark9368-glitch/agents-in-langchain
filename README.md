@@ -102,13 +102,7 @@ python main.py "What is the capital of Rajasthan and its current weather?"
 
 ---
 
-## VS Code tips
 
-- Select the `.venv` interpreter: `Ctrl+Shift+P` → **Python: Select Interpreter**
-- Recommended extensions: **Python**, **Pylance**, **Python Debugger**
-- Optional: create `.vscode/settings.json` to auto-activate the venv (already ignored by git)
-
----
 
 ## Notes
 
